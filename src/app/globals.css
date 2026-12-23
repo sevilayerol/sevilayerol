@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#f8fafc] text-slate-900 antialiased selection:bg-brand-600/15 selection:text-brand-700 dark:bg-[#0b1120] dark:text-slate-100 dark:selection:bg-brand-400/25 dark:selection:text-brand-200;
+  }
+}
+
+.bg-editorial-grid {
+  background-image: radial-gradient(rgba(15, 76, 129, 0.11) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-editorial-grid {
+  background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
